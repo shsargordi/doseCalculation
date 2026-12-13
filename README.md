@@ -35,3 +35,11 @@ For additional details on the methodology and evaluation protocol, please refer 
 Pretrained weights are provided with this codebase.
 
 Path: `/weights/pretrained_model.pt` 
+
+---
+
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
